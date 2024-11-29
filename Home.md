@@ -1,0 +1,1 @@
+Read the Wiki [here.](https://github.com/chathura-de-silva/Firesense/wiki)
